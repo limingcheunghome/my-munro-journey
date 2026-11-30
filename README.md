@@ -6,9 +6,9 @@ A personal record of my journey to complete all 282 Scottish Munros.
 
 ## Progress
 
-**Completed: 66 / 282**
+**Completed: 67 / 282**
 
-**Remaining: 282 - 66 = 216**
+**Remaining: 282 - 67 = 215**
 
 ---
 
@@ -16,6 +16,7 @@ A personal record of my journey to complete all 282 Scottish Munros.
 
 | # | Munro | Date | Rating | Companions |
 |---|---|---|---|---|
+| 67 | [Meall a' Bhùiridh](munros/meall-a-bhuiridh.md) | 2026-10-17 | 6 / 10 | solo |
 | 66 | [Càrn a' Choire Bhòidheach](munros/carn-a-choire-bhoidheach.md) | 2026-09-02 | 4 / 10 | solo |
 | 65 | [Lochnagar](munros/lochnagar.md) | 2026-09-02 | 8 / 10 | solo |
 | 64 | [Beinn Dearg (Blair Atholl)](munros/beinn-dearg-blair-atholl.md) | 2026-07-18 | 7 / 10 | Stuart |
@@ -97,7 +98,7 @@ A personal record of my journey to complete all 282 Scottish Munros.
 
 ## Remaining Munros
 
-216 Munros to go. See the [munros/](munros/) folder for individual records as they are completed.
+215 Munros to go. See the [munros/](munros/) folder for individual records as they are completed.
 
 ---
 

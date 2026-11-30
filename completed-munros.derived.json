@@ -1,9 +1,18 @@
 {
   "generatedFrom": "munros/*.md",
-  "generatedAt": "2026-09-08T22:06:46.966Z",
-  "completedCount": 66,
+  "generatedAt": "2026-11-30T22:49:21.808Z",
+  "completedCount": 67,
   "totalMunros": 282,
   "completedMunros": [
+    {
+      "number": 67,
+      "name": "Meall a' Bhùiridh",
+      "slug": "meall-a-bhuiridh",
+      "recordPath": "munros/meall-a-bhuiridh.md",
+      "dateCompleted": "2026-10-17",
+      "rating": 6,
+      "companionsText": "solo"
+    },
     {
       "number": 66,
       "name": "Càrn a' Choire Bhòidheach",
@@ -45,7 +54,7 @@
       "name": "Glas Tulaichean",
       "slug": "glas-tulaichean",
       "recordPath": "munros/glas-tulaichean.md",
-      "dateCompleted": "2026-05-20",
+      "dateCompleted": "2026-06-20",
       "rating": 9,
       "companionsText": "Darryl"
     },

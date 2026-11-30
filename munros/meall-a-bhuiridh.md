@@ -46,6 +46,22 @@ Inversions, ice, lunch in the hills under the winter sun - bit 😨 but 😃
 
 ## Photos
 
+![Route photo](../images/meall-a-bhuiridh/inversion.jpg)
+
+*Winter morning inversion*
+
+![Route photo](../images/meall-a-bhuiridh/icyrock.jpg)
+
+*Deadly rock*
+
+![Route photo](../images/meall-a-bhuiridh/rannoch.jpg)
+
+*A favourite spot*
+
+![Route photo](../images/meall-a-bhuiridh/lunch.jpg)
+
+*Late lunch*
+
 ### Route
 
-![Route photo](../images/meall-a-bhuiridh/route.jpg)
+![Route photo](../images/meall-a-bhuiridh/route.png)

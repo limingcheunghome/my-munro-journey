@@ -20,21 +20,21 @@
 
 ## Notes
 
-Glencoe - here I come again - after several nerve racking summits! Meall-a-bhuiridh is part chairlift and a mere 4-5 mile round trip - how hard can it be!
+Glencoe – here I come again – after several nerve-racking summits! Meall a’ Bhùiridh is reached partly by chairlift and is a mere 4–5-mile round trip – how hard can it be!
 
-Having failed to persuade myself to get moving, the sure way to get a hill in is to book into some accomodation Friday night and so there I was travelling to Tyndrum on Friday night - before the night comes in. A poor fish supper and a night's sleep, I was on the way. After a granola breakfast stored in my new icebox - seemed cool enough. Given the car needed de-icing, it may well have worked without the icebox! The chicken and vegetable couscous still looked decent.
+Having failed to persuade myself to get moving, I find that the surest way to get a hill in is to book accommodation for Friday night. That was how I found myself travelling to Tyndrum on Friday evening, before it got dark. After a poor fish supper and a night's sleep, I was on my way, stopping for a granola breakfast from my new icebox. It seemed cool enough – so cool, in fact, that the car needed de-icing, and the icebox may well have worked even without the ice! The chicken and vegetable couscous still looked good enough to survive a few hours.
 
-Driving through an inversion was great - must get out for some early morning road trips in the winter!
+Driving through an inversion was great – it made me want to get out for more early-morning road trips in the winter!
 
-Was a bit annoyed with myself for not getting going till just after 10 - an hour later than plan. An uneventful ride up the hill on the chairlift - somewhat sheepish looking down on the hardworkers walking up. On 'landing', the first third was noting to self to get some new boots. These ones have no grip to speak of on the soles! After it getting harder the realisation came that the shoes are fine but that the ice had not completely melted leaving patchy glossy rocks. Balancing on random rocks that may have some invisible ice was hard and slow - I should totally have gone for earlier start.
+I was annoyed with myself for not getting moving until just after 10, an hour later than planned. The ride up the hill on the chairlift was uneventful – but I felt somewhat sheepish looking down on the people walking up. Once I landed, I spent the first third of the walk noting to myself that I needed new boots: these ones had no grip to speak of on the soles! As it got harder, I realised the shoes were probably fine; the ice had not completely melted, leaving patchy, glossy rocks. Balancing on random rocks that might have invisible ice was difficult and slow – I should definitely have started earlier for a longer day.
 
-Eventually the hill-moment appeared - view of the Glencoe valley stayed on - and The Ben! 
+Eventually the hill moment arrived: views of the Glencoe valley opened up, as did views of Ben Nevis.
 
-On summitting, I had already decided munro two was not happening today - or ever! Ropey rocks, dicey, airy path down to saddle as per feedback from others returning and some who had bailed out. A quick stop was afforded for fear of missing the return chairlift at 4pm. Quick stop to admire the saddle and ridge which was not to be. Picked out some route - probably not the best so ended up bumming down the icy rocks some fair distance.
+On summiting, I had already decided that a second Munro was not happening today – or perhaps ever! The rocks and path down to the saddle looked ropey and airy, as others returning and some who had bailed out had warned. I made a quick stop for fear of missing the return chairlift at 4 pm. It was only a brief stop to admire the saddle and ridge that I would not be attempting. I picked out a route – probably not the best – and ended up bum-sliding down the icy rocks for quite a distance.
 
-Nearing the chairlift just before 3pm, I thought a lunch stop is in order with a cup of tea - without running risk of missing chairlift and needing to walk down and drive back in dark (or sleep in car!). 
+Just before 3 pm, as I neared the chairlift, I decided it was time for lunch and a cup of tea – without risking missing the chairlift and having to walk down and drive home in the dark (or sleep in the car!).
 
-The chairlift down assured me it was the right decision - observing folk walking down gingerly and slipping on what was possible a muddy, steep path. £20 well spent.
+The chairlift down reassured me that I had made the right decision. From it, I watched people walking down gingerly, slipping on what looked like a muddy, steep path. £20 well spent.
 
 ---
 
